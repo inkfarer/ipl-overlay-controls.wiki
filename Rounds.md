@@ -94,14 +94,14 @@ NodeCG.waitForReplicants(gameWinners, scoreboardData).then(() => {
             let winnerName = '';
 
             if (winner === 0) {
-                winnerName = 'Undecided';
                 // No winner has been declared.
+                winnerName = 'Undecided';
             } else if (winner === 1) {
-                winnerName = scoreboardData.teamAInfo.name;
                 // The first team has won the game.
+                winnerName = scoreboardData.teamAInfo.name;
             } else if (winner === 2) {
-                winnerName = scoreboardData.teamBInfo.name;
                 // The second team has won.
+                winnerName = scoreboardData.teamBInfo.name;
             }
 
             handleWinner(i, winnerName);
