@@ -4,6 +4,12 @@ ipl-overlay-controls is used by Inkling Performance Labs to control Splatoon tou
 
 ## Replicants
 
-Below is a list of replicants exposed by this bundle. (["Replicant" on the NodeCG wiki](https://www.nodecg.dev/docs/classes/replicant))
+Below is a list of features for this bundle, and the replicants that they expose to graphics. (["Replicant" on the NodeCG wiki](https://www.nodecg.dev/docs/classes/replicant))
 
-(todo)
+* [Tournament Data](https://github.com/inkfarer/ipl-overlay-controls/wiki/Tournament-data)
+* [Casters](https://github.com/inkfarer/ipl-overlay-controls/wiki/Casters)
+* [Music](https://github.com/inkfarer/ipl-overlay-controls/wiki/Music)
+* [Next Round Timer](https://github.com/inkfarer/ipl-overlay-controls/wiki/Next-Round-Timer)
+* [Rounds](https://github.com/inkfarer/ipl-overlay-controls/wiki/Rounds)
+* [Scenes](https://github.com/inkfarer/ipl-overlay-controls/wiki/Scenes)
+* [Scoreboard](https://github.com/inkfarer/ipl-overlay-controls/wiki/Scoreboard)
