@@ -14,12 +14,13 @@ Contains the ID of the round currently selected as active via the "Break Screen"
 [Schema](https://github.com/inkfarer/ipl-overlay-controls/blob/master/schemas/rounds.json)
 
 Contains properties about all defined rounds, specifically the round's declared name, and an array with the stages and modes being played.
+Can be manipulated from the "Rounds" dashboard panel.
 
 ## gameWinners
 
 [Schema](https://github.com/inkfarer/ipl-overlay-controls/blob/master/schemas/gameWinners.json)
 
-An array of numbers. Contains which side has won any given round.
+An array of numbers. Contains which side has won any given round. Set from the "Current Round" dashboard panel.
 
 Expected values:
 * 0 - No win has occurred.
