@@ -4,6 +4,6 @@ ipl-overlay-controls is used by Inkling Performance Labs to control Splatoon tou
 
 ## Replicants
 
-Below is a list of replicants exposed by this bundle.
+Below is a list of replicants exposed by this bundle. (["Replicant" on the NodeCG wiki](https://www.nodecg.dev/docs/classes/replicant))
 
 (todo)
