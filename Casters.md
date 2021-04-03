@@ -15,9 +15,9 @@ Limited to a maximum of 3 by the dashboard and schema to simplify overlay design
 const casters = nodecg.Replicant('casters');
 
 casters.on('change', (newValue) => {
+    console.log('The casters have been updated:');
     Object.keys(newValue).forEach((item) => {
         const newCaster = newValue[item];
-        console.log('The casters have been updated:');
         handleCaster(newCaster);
     });
 });
