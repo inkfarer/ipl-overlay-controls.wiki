@@ -27,6 +27,15 @@ Expected values:
 * 1 - Team A has won.
 * 2 - Team B has won.
 
+## setWinnersAutomatically
+
+[Schema](https://github.com/inkfarer/ipl-overlay-controls/blob/master/schemas/setWinnersAutomatically.json)
+
+If true, the dashboard tries to set the value for `gameWinners` automatically when the value of the `teamScores` replicant changes.
+For example, if the score changes from 1-1 to 1-2 in favor of Team B, the dashboard assumes that the winner of game 3 was Team B.
+
+This replicant is not required to be checked by graphics.
+
 ## Code examples
 
 ### activeRoundId & rounds
