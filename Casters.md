@@ -7,6 +7,12 @@ Casters (Also known as Commentators) are the heart of a quality tournament broad
 Contains information about the current casters. 
 Limited to a maximum of 3 by the dashboard and schema to simplify overlay design.
 
+## mainShowCasters
+
+*Message* ([more info](https://www.nodecg.dev/docs/concepts-and-terminology#messages))
+
+Informs graphics that they should display caster information. Used when a game is ongoing to show caster info below the scoreboard.
+
 ## Radia productions
 
 `ipl-overlay-controls` provides a method of loading commentator information through an instance of the [Radia-Productions API.](https://github.com/IPLSplatoon/Radia-Productions)
