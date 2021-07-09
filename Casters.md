@@ -5,7 +5,7 @@ Casters (Also known as Commentators) are the heart of a quality tournament broad
 [Schema](https://github.com/inkfarer/ipl-overlay-controls/blob/master/schemas/casters.json)
 
 Contains information about the current casters. 
-Limited to a maximum of 3 by the dashboard and schema to simplify overlay design, and because our tournaments have never had more than two commentators live at once.
+Limited to a maximum of 3 by the dashboard and schema to simplify overlay design.
 
 ## Radia productions
 
