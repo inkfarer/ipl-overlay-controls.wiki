@@ -16,7 +16,7 @@ Currently, the code required in [Radia-Productions API](https://github.com/IPLSp
 
 ## Code Examples
 
-# predictionStore
+### predictionStore
 ```ts
 predictionStore.on('change', (newValue) => {
     console.log(`total channel points used: ${prediction.outcomes[0].channel_points + prediction.outcomes[1].channel_points}`);
