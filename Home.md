@@ -14,6 +14,7 @@ Below is a list of features for this bundle, and the replicants that they expose
 * [Scenes](https://github.com/inkfarer/ipl-overlay-controls/wiki/Scenes)
 * [Scoreboard](https://github.com/inkfarer/ipl-overlay-controls/wiki/Scoreboard)
 * [Highlighted Matches](https://github.com/inkfarer/ipl-overlay-controls/wiki/Highlighted-matches)
+* [Predictions](https://github.com/inkfarer/ipl-overlay-controls/wiki/Predictions)
 
 ## Info
 
